@@ -1,0 +1,13 @@
+{
+  "n_patients": 3000,
+  "seed": 20261229,
+  "n_cancer_deaths": 1085,
+  "n_other_deaths": 920,
+  "n_censored": 995,
+  "true_cif_cancer_10y": 0.46991765796778334,
+  "aalen_johansen_10y": 0.45804653324687183,
+  "naive_km_10y": 0.6477376549411902,
+  "km_relative_overestimate_10y_pct": 37.84067143644086,
+  "n_bootstrap_successful": 150,
+  "n_bootstrap_failed": 0
+}
